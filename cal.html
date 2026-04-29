@@ -1,0 +1,20 @@
+<html>
+<head>calculator</head>
+    <body>
+        <input id ="val"/>
+        <input id="val2"/>
+        <br>
+        <button id ="addbutton">Add</button>
+        <p id="result"> </p>
+    </body>
+    <script>
+       document.getElementById("addbutton").onclick=add; 
+function add()
+{
+    let a= document.getElementById("val").value;
+    let b= document.getElementById("val2").value;
+    let res =parseInt(a)+parseInt(b);
+   document.getElementById("result").innerHTML=res;
+}
+    </script>
+</html>
