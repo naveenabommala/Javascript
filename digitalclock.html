@@ -1,0 +1,21 @@
+<html>
+    <head> Digital clock </head>
+        <body>
+            <h1 id ="dc">  </h1>
+        </body>
+        <script>
+            function time()
+            {
+let date =new Date();
+let h=date.getHours();
+let m=date.getMinutes();
+let s =date.getSeconds();
+let tm =h+":"+m+":"+s;
+document.getElementById("dc").innerHTML=tm;
+setTimeout(time,1000);
+
+            }
+            time();
+        </script>
+    
+</html>
